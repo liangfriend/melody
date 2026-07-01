@@ -1,6 +1,7 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.buildSampleSentenceIndexStep3 = buildSampleSentenceIndexStep3;
+const note_1 = require("./note");
 const sentenceContext_1 = require("./sentenceContext");
 const midiKey_1 = require("./midiKey");
 function buildSampleSentenceInfo(sampleWeight, current, previous, prevSentence) {
@@ -26,7 +27,7 @@ function buildSampleSentenceInfo(sampleWeight, current, previous, prevSentence) 
 function buildSampleSentenceIndexStep3(state) {
     const pairs = [];
     state.filteredSamples.forEach((example, sampleIndex) => {
-        var _a, _b, _c, _d, _e, _f, _g;
+        var _a, _b, _c, _d, _e, _f, _g, _h;
         const sampleWeight = (_a = state.sampleWeights[sampleIndex]) !== null && _a !== void 0 ? _a : 1;
         const sentences = (_b = example.melody) !== null && _b !== void 0 ? _b : [];
         if (sentences.length < 2)
@@ -59,6 +60,10 @@ function buildSampleSentenceIndexStep3(state) {
                     (0, midiKey_1.isForbiddenPhraseConnection)(preLastNote.midi, nextFirstNote.midi, (_f = state.params) === null || _f === void 0 ? void 0 : _f.key, (_g = example.params) === null || _g === void 0 ? void 0 : _g.key)) {
                     continue;
                 }
+            }
+            if (((_h = state.preSentence) === null || _h === void 0 ? void 0 : _h.melody.length) &&
+                (0, note_1.isMelodyEqual)(next.sample.sentence, state.preSentence.melody)) {
+                continue;
             }
             pairs.push({
                 current: buildSampleSentenceInfo(sampleWeight, current.context, previous, prevSentence),

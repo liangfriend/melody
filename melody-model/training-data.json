@@ -1074,49 +1074,133 @@
       "melody": [
         {
           "sentence": [
-            { "midi": 60, "chronaxie": 64 },
-            { "midi": 62, "chronaxie": 64 },
-            { "midi": 64, "chronaxie": 64 },
-            { "midi": 65, "chronaxie": 64 },
-            { "midi": 67, "chronaxie": 64 },
-            { "midi": 69, "chronaxie": 64 },
-            { "midi": 67, "chronaxie": 64 }
+            {
+              "midi": 60,
+              "chronaxie": 64
+            },
+            {
+              "midi": 62,
+              "chronaxie": 64
+            },
+            {
+              "midi": 64,
+              "chronaxie": 64
+            },
+            {
+              "midi": 65,
+              "chronaxie": 64
+            },
+            {
+              "midi": 67,
+              "chronaxie": 64
+            },
+            {
+              "midi": 69,
+              "chronaxie": 64
+            },
+            {
+              "midi": 67,
+              "chronaxie": 64
+            }
           ],
           "totalChronaxie": 448
         },
         {
           "sentence": [
-            { "midi": 67, "chronaxie": 64 },
-            { "midi": 65, "chronaxie": 64 },
-            { "midi": 64, "chronaxie": 64 },
-            { "midi": 62, "chronaxie": 64 },
-            { "midi": 64, "chronaxie": 64 },
-            { "midi": 65, "chronaxie": 64 },
-            { "midi": 67, "chronaxie": 64 }
+            {
+              "midi": 67,
+              "chronaxie": 64
+            },
+            {
+              "midi": 65,
+              "chronaxie": 64
+            },
+            {
+              "midi": 64,
+              "chronaxie": 64
+            },
+            {
+              "midi": 62,
+              "chronaxie": 64
+            },
+            {
+              "midi": 64,
+              "chronaxie": 64
+            },
+            {
+              "midi": 65,
+              "chronaxie": 64
+            },
+            {
+              "midi": 67,
+              "chronaxie": 64
+            }
           ],
           "totalChronaxie": 448
         },
         {
           "sentence": [
-            { "midi": 67, "chronaxie": 64 },
-            { "midi": 69, "chronaxie": 64 },
-            { "midi": 67, "chronaxie": 64 },
-            { "midi": 65, "chronaxie": 64 },
-            { "midi": 64, "chronaxie": 64 },
-            { "midi": 62, "chronaxie": 64 },
-            { "midi": 60, "chronaxie": 64 }
+            {
+              "midi": 67,
+              "chronaxie": 64
+            },
+            {
+              "midi": 69,
+              "chronaxie": 64
+            },
+            {
+              "midi": 67,
+              "chronaxie": 64
+            },
+            {
+              "midi": 65,
+              "chronaxie": 64
+            },
+            {
+              "midi": 64,
+              "chronaxie": 64
+            },
+            {
+              "midi": 62,
+              "chronaxie": 64
+            },
+            {
+              "midi": 60,
+              "chronaxie": 64
+            }
           ],
           "totalChronaxie": 448
         },
         {
           "sentence": [
-            { "midi": 60, "chronaxie": 64 },
-            { "midi": 62, "chronaxie": 64 },
-            { "midi": 64, "chronaxie": 64 },
-            { "midi": 65, "chronaxie": 64 },
-            { "midi": 67, "chronaxie": 64 },
-            { "midi": 64, "chronaxie": 64 },
-            { "midi": 60, "chronaxie": 128 }
+            {
+              "midi": 60,
+              "chronaxie": 64
+            },
+            {
+              "midi": 62,
+              "chronaxie": 64
+            },
+            {
+              "midi": 64,
+              "chronaxie": 64
+            },
+            {
+              "midi": 65,
+              "chronaxie": 64
+            },
+            {
+              "midi": 67,
+              "chronaxie": 64
+            },
+            {
+              "midi": 64,
+              "chronaxie": 64
+            },
+            {
+              "midi": 60,
+              "chronaxie": 128
+            }
           ],
           "totalChronaxie": 512
         }
@@ -1133,49 +1217,133 @@
       "melody": [
         {
           "sentence": [
-            { "midi": 67, "chronaxie": 64 },
-            { "midi": 69, "chronaxie": 64 },
-            { "midi": 71, "chronaxie": 64 },
-            { "midi": 72, "chronaxie": 64 },
-            { "midi": 74, "chronaxie": 64 },
-            { "midi": 71, "chronaxie": 64 },
-            { "midi": 69, "chronaxie": 64 }
+            {
+              "midi": 67,
+              "chronaxie": 64
+            },
+            {
+              "midi": 69,
+              "chronaxie": 64
+            },
+            {
+              "midi": 71,
+              "chronaxie": 64
+            },
+            {
+              "midi": 72,
+              "chronaxie": 64
+            },
+            {
+              "midi": 74,
+              "chronaxie": 64
+            },
+            {
+              "midi": 71,
+              "chronaxie": 64
+            },
+            {
+              "midi": 69,
+              "chronaxie": 64
+            }
           ],
           "totalChronaxie": 448
         },
         {
           "sentence": [
-            { "midi": 69, "chronaxie": 64 },
-            { "midi": 71, "chronaxie": 64 },
-            { "midi": 72, "chronaxie": 64 },
-            { "midi": 74, "chronaxie": 64 },
-            { "midi": 76, "chronaxie": 64 },
-            { "midi": 74, "chronaxie": 64 },
-            { "midi": 72, "chronaxie": 64 }
+            {
+              "midi": 69,
+              "chronaxie": 64
+            },
+            {
+              "midi": 71,
+              "chronaxie": 64
+            },
+            {
+              "midi": 72,
+              "chronaxie": 64
+            },
+            {
+              "midi": 74,
+              "chronaxie": 64
+            },
+            {
+              "midi": 76,
+              "chronaxie": 64
+            },
+            {
+              "midi": 74,
+              "chronaxie": 64
+            },
+            {
+              "midi": 72,
+              "chronaxie": 64
+            }
           ],
           "totalChronaxie": 448
         },
         {
           "sentence": [
-            { "midi": 71, "chronaxie": 64 },
-            { "midi": 72, "chronaxie": 64 },
-            { "midi": 74, "chronaxie": 64 },
-            { "midi": 76, "chronaxie": 64 },
-            { "midi": 74, "chronaxie": 64 },
-            { "midi": 72, "chronaxie": 64 },
-            { "midi": 71, "chronaxie": 64 }
+            {
+              "midi": 71,
+              "chronaxie": 64
+            },
+            {
+              "midi": 72,
+              "chronaxie": 64
+            },
+            {
+              "midi": 74,
+              "chronaxie": 64
+            },
+            {
+              "midi": 76,
+              "chronaxie": 64
+            },
+            {
+              "midi": 74,
+              "chronaxie": 64
+            },
+            {
+              "midi": 72,
+              "chronaxie": 64
+            },
+            {
+              "midi": 71,
+              "chronaxie": 64
+            }
           ],
           "totalChronaxie": 448
         },
         {
           "sentence": [
-            { "midi": 74, "chronaxie": 64 },
-            { "midi": 72, "chronaxie": 64 },
-            { "midi": 71, "chronaxie": 64 },
-            { "midi": 69, "chronaxie": 64 },
-            { "midi": 71, "chronaxie": 64 },
-            { "midi": 69, "chronaxie": 64 },
-            { "midi": 67, "chronaxie": 128 }
+            {
+              "midi": 74,
+              "chronaxie": 64
+            },
+            {
+              "midi": 72,
+              "chronaxie": 64
+            },
+            {
+              "midi": 71,
+              "chronaxie": 64
+            },
+            {
+              "midi": 69,
+              "chronaxie": 64
+            },
+            {
+              "midi": 71,
+              "chronaxie": 64
+            },
+            {
+              "midi": 69,
+              "chronaxie": 64
+            },
+            {
+              "midi": 67,
+              "chronaxie": 128
+            }
           ],
           "totalChronaxie": 512
         }
@@ -1192,49 +1360,133 @@
       "melody": [
         {
           "sentence": [
-            { "midi": 60, "chronaxie": 32 },
-            { "midi": 62, "chronaxie": 32 },
-            { "midi": 64, "chronaxie": 32 },
-            { "midi": 65, "chronaxie": 32 },
-            { "midi": 67, "chronaxie": 32 },
-            { "midi": 64, "chronaxie": 32 },
-            { "midi": 60, "chronaxie": 64 }
+            {
+              "midi": 60,
+              "chronaxie": 32
+            },
+            {
+              "midi": 62,
+              "chronaxie": 32
+            },
+            {
+              "midi": 64,
+              "chronaxie": 32
+            },
+            {
+              "midi": 65,
+              "chronaxie": 32
+            },
+            {
+              "midi": 67,
+              "chronaxie": 32
+            },
+            {
+              "midi": 64,
+              "chronaxie": 32
+            },
+            {
+              "midi": 60,
+              "chronaxie": 64
+            }
           ],
           "totalChronaxie": 256
         },
         {
           "sentence": [
-            { "midi": 67, "chronaxie": 32 },
-            { "midi": 69, "chronaxie": 32 },
-            { "midi": 67, "chronaxie": 32 },
-            { "midi": 64, "chronaxie": 32 },
-            { "midi": 62, "chronaxie": 32 },
-            { "midi": 64, "chronaxie": 32 },
-            { "midi": 60, "chronaxie": 64 }
+            {
+              "midi": 67,
+              "chronaxie": 32
+            },
+            {
+              "midi": 69,
+              "chronaxie": 32
+            },
+            {
+              "midi": 67,
+              "chronaxie": 32
+            },
+            {
+              "midi": 64,
+              "chronaxie": 32
+            },
+            {
+              "midi": 62,
+              "chronaxie": 32
+            },
+            {
+              "midi": 64,
+              "chronaxie": 32
+            },
+            {
+              "midi": 60,
+              "chronaxie": 64
+            }
           ],
           "totalChronaxie": 256
         },
         {
           "sentence": [
-            { "midi": 64, "chronaxie": 32 },
-            { "midi": 62, "chronaxie": 32 },
-            { "midi": 60, "chronaxie": 32 },
-            { "midi": 62, "chronaxie": 32 },
-            { "midi": 64, "chronaxie": 32 },
-            { "midi": 65, "chronaxie": 32 },
-            { "midi": 67, "chronaxie": 64 }
+            {
+              "midi": 64,
+              "chronaxie": 32
+            },
+            {
+              "midi": 62,
+              "chronaxie": 32
+            },
+            {
+              "midi": 60,
+              "chronaxie": 32
+            },
+            {
+              "midi": 62,
+              "chronaxie": 32
+            },
+            {
+              "midi": 64,
+              "chronaxie": 32
+            },
+            {
+              "midi": 65,
+              "chronaxie": 32
+            },
+            {
+              "midi": 67,
+              "chronaxie": 64
+            }
           ],
           "totalChronaxie": 256
         },
         {
           "sentence": [
-            { "midi": 67, "chronaxie": 32 },
-            { "midi": 65, "chronaxie": 32 },
-            { "midi": 64, "chronaxie": 32 },
-            { "midi": 62, "chronaxie": 32 },
-            { "midi": 64, "chronaxie": 32 },
-            { "midi": 62, "chronaxie": 32 },
-            { "midi": 60, "chronaxie": 64 }
+            {
+              "midi": 67,
+              "chronaxie": 32
+            },
+            {
+              "midi": 65,
+              "chronaxie": 32
+            },
+            {
+              "midi": 64,
+              "chronaxie": 32
+            },
+            {
+              "midi": 62,
+              "chronaxie": 32
+            },
+            {
+              "midi": 64,
+              "chronaxie": 32
+            },
+            {
+              "midi": 62,
+              "chronaxie": 32
+            },
+            {
+              "midi": 60,
+              "chronaxie": 64
+            }
           ],
           "totalChronaxie": 256
         }
@@ -1251,49 +1503,133 @@
       "melody": [
         {
           "sentence": [
-            { "midi": 67, "chronaxie": 32 },
-            { "midi": 69, "chronaxie": 32 },
-            { "midi": 71, "chronaxie": 32 },
-            { "midi": 74, "chronaxie": 32 },
-            { "midi": 76, "chronaxie": 32 },
-            { "midi": 74, "chronaxie": 32 },
-            { "midi": 67, "chronaxie": 64 }
+            {
+              "midi": 67,
+              "chronaxie": 32
+            },
+            {
+              "midi": 69,
+              "chronaxie": 32
+            },
+            {
+              "midi": 71,
+              "chronaxie": 32
+            },
+            {
+              "midi": 74,
+              "chronaxie": 32
+            },
+            {
+              "midi": 76,
+              "chronaxie": 32
+            },
+            {
+              "midi": 74,
+              "chronaxie": 32
+            },
+            {
+              "midi": 67,
+              "chronaxie": 64
+            }
           ],
           "totalChronaxie": 256
         },
         {
           "sentence": [
-            { "midi": 71, "chronaxie": 32 },
-            { "midi": 74, "chronaxie": 32 },
-            { "midi": 76, "chronaxie": 32 },
-            { "midi": 74, "chronaxie": 32 },
-            { "midi": 71, "chronaxie": 32 },
-            { "midi": 69, "chronaxie": 32 },
-            { "midi": 67, "chronaxie": 64 }
+            {
+              "midi": 71,
+              "chronaxie": 32
+            },
+            {
+              "midi": 74,
+              "chronaxie": 32
+            },
+            {
+              "midi": 76,
+              "chronaxie": 32
+            },
+            {
+              "midi": 74,
+              "chronaxie": 32
+            },
+            {
+              "midi": 71,
+              "chronaxie": 32
+            },
+            {
+              "midi": 69,
+              "chronaxie": 32
+            },
+            {
+              "midi": 67,
+              "chronaxie": 64
+            }
           ],
           "totalChronaxie": 256
         },
         {
           "sentence": [
-            { "midi": 74, "chronaxie": 32 },
-            { "midi": 76, "chronaxie": 32 },
-            { "midi": 74, "chronaxie": 32 },
-            { "midi": 71, "chronaxie": 32 },
-            { "midi": 74, "chronaxie": 32 },
-            { "midi": 76, "chronaxie": 32 },
-            { "midi": 74, "chronaxie": 64 }
+            {
+              "midi": 74,
+              "chronaxie": 32
+            },
+            {
+              "midi": 76,
+              "chronaxie": 32
+            },
+            {
+              "midi": 74,
+              "chronaxie": 32
+            },
+            {
+              "midi": 71,
+              "chronaxie": 32
+            },
+            {
+              "midi": 74,
+              "chronaxie": 32
+            },
+            {
+              "midi": 76,
+              "chronaxie": 32
+            },
+            {
+              "midi": 74,
+              "chronaxie": 64
+            }
           ],
           "totalChronaxie": 256
         },
         {
           "sentence": [
-            { "midi": 74, "chronaxie": 32 },
-            { "midi": 72, "chronaxie": 32 },
-            { "midi": 71, "chronaxie": 32 },
-            { "midi": 69, "chronaxie": 32 },
-            { "midi": 71, "chronaxie": 32 },
-            { "midi": 69, "chronaxie": 32 },
-            { "midi": 67, "chronaxie": 64 }
+            {
+              "midi": 74,
+              "chronaxie": 32
+            },
+            {
+              "midi": 72,
+              "chronaxie": 32
+            },
+            {
+              "midi": 71,
+              "chronaxie": 32
+            },
+            {
+              "midi": 69,
+              "chronaxie": 32
+            },
+            {
+              "midi": 71,
+              "chronaxie": 32
+            },
+            {
+              "midi": 69,
+              "chronaxie": 32
+            },
+            {
+              "midi": 67,
+              "chronaxie": 64
+            }
           ],
           "totalChronaxie": 256
         }
@@ -1310,41 +1646,101 @@
       "melody": [
         {
           "sentence": [
-            { "midi": 60, "chronaxie": 32 },
-            { "midi": 62, "chronaxie": 32 },
-            { "midi": 64, "chronaxie": 32 },
-            { "midi": 67, "chronaxie": 32 },
-            { "midi": 60, "chronaxie": 128 }
+            {
+              "midi": 60,
+              "chronaxie": 32
+            },
+            {
+              "midi": 62,
+              "chronaxie": 32
+            },
+            {
+              "midi": 64,
+              "chronaxie": 32
+            },
+            {
+              "midi": 67,
+              "chronaxie": 32
+            },
+            {
+              "midi": 60,
+              "chronaxie": 128
+            }
           ],
           "totalChronaxie": 256
         },
         {
           "sentence": [
-            { "midi": 67, "chronaxie": 32 },
-            { "midi": 64, "chronaxie": 32 },
-            { "midi": 62, "chronaxie": 32 },
-            { "midi": 64, "chronaxie": 32 },
-            { "midi": 60, "chronaxie": 128 }
+            {
+              "midi": 67,
+              "chronaxie": 32
+            },
+            {
+              "midi": 64,
+              "chronaxie": 32
+            },
+            {
+              "midi": 62,
+              "chronaxie": 32
+            },
+            {
+              "midi": 64,
+              "chronaxie": 32
+            },
+            {
+              "midi": 60,
+              "chronaxie": 128
+            }
           ],
           "totalChronaxie": 256
         },
         {
           "sentence": [
-            { "midi": 64, "chronaxie": 32 },
-            { "midi": 62, "chronaxie": 32 },
-            { "midi": 60, "chronaxie": 32 },
-            { "midi": 62, "chronaxie": 32 },
-            { "midi": 67, "chronaxie": 128 }
+            {
+              "midi": 64,
+              "chronaxie": 32
+            },
+            {
+              "midi": 62,
+              "chronaxie": 32
+            },
+            {
+              "midi": 60,
+              "chronaxie": 32
+            },
+            {
+              "midi": 62,
+              "chronaxie": 32
+            },
+            {
+              "midi": 67,
+              "chronaxie": 128
+            }
           ],
           "totalChronaxie": 256
         },
         {
           "sentence": [
-            { "midi": 67, "chronaxie": 32 },
-            { "midi": 65, "chronaxie": 32 },
-            { "midi": 64, "chronaxie": 32 },
-            { "midi": 62, "chronaxie": 32 },
-            { "midi": 60, "chronaxie": 128 }
+            {
+              "midi": 67,
+              "chronaxie": 32
+            },
+            {
+              "midi": 65,
+              "chronaxie": 32
+            },
+            {
+              "midi": 64,
+              "chronaxie": 32
+            },
+            {
+              "midi": 62,
+              "chronaxie": 32
+            },
+            {
+              "midi": 60,
+              "chronaxie": 128
+            }
           ],
           "totalChronaxie": 256
         }
@@ -1361,41 +1757,717 @@
       "melody": [
         {
           "sentence": [
+            {
+              "midi": 62,
+              "chronaxie": 32
+            },
+            {
+              "midi": 64,
+              "chronaxie": 32
+            },
+            {
+              "midi": 66,
+              "chronaxie": 32
+            },
+            {
+              "midi": 64,
+              "chronaxie": 32
+            },
+            {
+              "midi": 62,
+              "chronaxie": 128
+            }
+          ],
+          "totalChronaxie": 256
+        },
+        {
+          "sentence": [
+            {
+              "midi": 69,
+              "chronaxie": 32
+            },
+            {
+              "midi": 71,
+              "chronaxie": 32
+            },
+            {
+              "midi": 69,
+              "chronaxie": 32
+            },
+            {
+              "midi": 66,
+              "chronaxie": 32
+            },
+            {
+              "midi": 62,
+              "chronaxie": 128
+            }
+          ],
+          "totalChronaxie": 256
+        },
+        {
+          "sentence": [
+            {
+              "midi": 66,
+              "chronaxie": 32
+            },
+            {
+              "midi": 69,
+              "chronaxie": 32
+            },
+            {
+              "midi": 71,
+              "chronaxie": 32
+            },
+            {
+              "midi": 69,
+              "chronaxie": 32
+            },
+            {
+              "midi": 66,
+              "chronaxie": 128
+            }
+          ],
+          "totalChronaxie": 256
+        },
+        {
+          "sentence": [
+            {
+              "midi": 69,
+              "chronaxie": 32
+            },
+            {
+              "midi": 67,
+              "chronaxie": 32
+            },
+            {
+              "midi": 66,
+              "chronaxie": 32
+            },
+            {
+              "midi": 64,
+              "chronaxie": 32
+            },
+            {
+              "midi": 62,
+              "chronaxie": 128
+            }
+          ],
+          "totalChronaxie": 256
+        }
+      ]
+    },
+    {
+      "params": {
+        "style": "classical",
+        "mood": "calm"
+      },
+      "minMidi": 55,
+      "maxMidi": 64,
+      "melody": [
+        {
+          "sentence": [
+            {
+              "midi": 62,
+              "chronaxie": 32
+            },
+            {
+              "midi": 64,
+              "chronaxie": 32
+            },
+            {
+              "midi": 57,
+              "chronaxie": 32
+            },
+            {
+              "midi": 60,
+              "chronaxie": 48
+            },
+            {
+              "midi": 62,
+              "chronaxie": 32
+            },
+            {
+              "midi": 60,
+              "chronaxie": 32
+            },
+            {
+              "midi": 59,
+              "chronaxie": 64
+            }
+          ],
+          "totalChronaxie": 256
+        },
+        {
+          "sentence": [
+            {
+              "midi": 55,
+              "chronaxie": 32
+            },
+            {
+              "midi": 60,
+              "chronaxie": 32
+            },
+            {
+              "midi": 62,
+              "chronaxie": 32
+            },
+            {
+              "midi": 59,
+              "chronaxie": 48
+            },
+            {
+              "midi": 60,
+              "chronaxie": 32
+            },
+            {
+              "midi": 62,
+              "chronaxie": 32
+            },
+            {
+              "midi": 64,
+              "chronaxie": 64
+            }
+          ],
+          "totalChronaxie": 256
+        },
+        {
+          "sentence": [
+            {
+              "midi": 62,
+              "chronaxie": 32
+            },
+            {
+              "midi": 64,
+              "chronaxie": 32
+            },
+            {
+              "midi": 57,
+              "chronaxie": 32
+            },
+            {
+              "midi": 60,
+              "chronaxie": 48
+            },
+            {
+              "midi": 62,
+              "chronaxie": 32
+            },
+            {
+              "midi": 60,
+              "chronaxie": 32
+            },
+            {
+              "midi": 59,
+              "chronaxie": 64
+            }
+          ],
+          "totalChronaxie": 256
+        },
+        {
+          "sentence": [
+            {
+              "midi": 60,
+              "chronaxie": 32
+            },
+            {
+              "midi": 62,
+              "chronaxie": 32
+            },
+            {
+              "midi": 64,
+              "chronaxie": 32
+            },
+            {
+              "midi": 62,
+              "chronaxie": 48
+            },
+            {
+              "midi": 64,
+              "chronaxie": 32
+            },
+            {
+              "midi": 62,
+              "chronaxie": 32
+            },
+            {
+              "midi": 64,
+              "chronaxie": 64
+            }
+          ],
+          "totalChronaxie": 256
+        }
+      ]
+    },
+    {
+      "params": {
+        "style": "classical",
+        "mood": "calm"
+      },
+      "minMidi": 55,
+      "maxMidi": 64,
+      "melody": [
+        {
+          "sentence": [
+            {
+              "midi": 64,
+              "chronaxie": 64
+            },
+            {
+              "midi": 62,
+              "chronaxie": 64
+            },
+            {
+              "midi": 60,
+              "chronaxie": 64
+            },
+            {
+              "midi": 62,
+              "chronaxie": 64
+            },
+            {
+              "midi": 64,
+              "chronaxie": 64
+            },
+            {
+              "midi": 57,
+              "chronaxie": 64
+            },
+            {
+              "midi": 67,
+              "chronaxie": 128
+            }
+          ],
+          "totalChronaxie": 512
+        },
+        {
+          "sentence": [
+            {
+              "midi": 64,
+              "chronaxie": 64
+            },
+            {
+              "midi": 62,
+              "chronaxie": 64
+            },
+            {
+              "midi": 60,
+              "chronaxie": 64
+            },
+            {
+              "midi": 62,
+              "chronaxie": 64
+            },
+            {
+              "midi": 64,
+              "chronaxie": 64
+            },
+            {
+              "midi": 67,
+              "chronaxie": 64
+            },
+            {
+              "midi": 67,
+              "chronaxie": 128
+            }
+          ],
+          "totalChronaxie": 512
+        },
+        {
+          "sentence": [
+            {
+              "midi": 69,
+              "chronaxie": 64
+            },
+            {
+              "midi": 71,
+              "chronaxie": 64
+            },
+            {
+              "midi": 72,
+              "chronaxie": 64
+            },
+            {
+              "midi": 72,
+              "chronaxie": 64
+            },
+            {
+              "midi": 72,
+              "chronaxie": 64
+            },
+            {
+              "midi": 69,
+              "chronaxie": 64
+            },
+            {
+              "midi": 67,
+              "chronaxie": 128
+            }
+          ],
+          "totalChronaxie": 512
+        },
+        {
+          "sentence": [
+            {
+              "midi": 67,
+              "chronaxie": 64
+            },
+            {
+              "midi": 69,
+              "chronaxie": 64
+            },
+            {
+              "midi": 64,
+              "chronaxie": 64
+            },
+            {
+              "midi": 64,
+              "chronaxie": 64
+            },
+            {
+              "midi": 64,
+              "chronaxie": 64
+            },
+            {
+              "midi": 62,
+              "chronaxie": 64
+            },
+            {
+              "midi": 67,
+              "chronaxie": 128
+            }
+          ],
+          "totalChronaxie": 512
+        }
+      ]
+    },
+    {
+      "params": {
+        "style": "classical",
+        "mood": "calm"
+      },
+      "minMidi": 1,
+      "melody": [
+        {
+          "sentence": [
+            {
+              "midi": 67,
+              "chronaxie": 32
+            },
+            {
+              "midi": 64,
+              "chronaxie": 32
+            },
+            {
+              "midi": 67,
+              "chronaxie": 32
+            },
+            {
+              "midi": 64,
+              "chronaxie": 32
+            },
+            {
+              "midi": 67,
+              "chronaxie": 32
+            },
+            {
+              "midi": 64,
+              "chronaxie": 32
+            },
+            {
+              "midi": 60,
+              "chronaxie": 64
+            }
+          ],
+          "totalChronaxie": 256
+        },
+        {
+          "sentence": [
+            {
+              "midi": 62,
+              "chronaxie": 32
+            },
+            {
+              "midi": 65,
+              "chronaxie": 32
+            },
+            {
+              "midi": 64,
+              "chronaxie": 32
+            },
+            {
+              "midi": 62,
+              "chronaxie": 32
+            },
+            {
+              "midi": 67,
+              "chronaxie": 32
+            },
+            {
+              "midi": 67,
+              "chronaxie": 32
+            },
+            {
+              "midi": 67,
+              "chronaxie": 64
+            }
+          ],
+          "totalChronaxie": 256
+        },
+        {
+          "sentence": [
+            {
+              "midi": 67,
+              "chronaxie": 32
+            },
+            {
+              "midi": 64,
+              "chronaxie": 32
+            },
+            {
+              "midi": 67,
+              "chronaxie": 32
+            },
+            {
+              "midi": 64,
+              "chronaxie": 32
+            },
+            {
+              "midi": 67,
+              "chronaxie": 32
+            },
+            {
+              "midi": 64,
+              "chronaxie": 32
+            },
+            {
+              "midi": 60,
+              "chronaxie": 64
+            }
+          ],
+          "totalChronaxie": 256
+        },
+        {
+          "sentence": [
+            {
+              "midi": 62,
+              "chronaxie": 32
+            },
+            {
+              "midi": 65,
+              "chronaxie": 32
+            },
+            {
+              "midi": 64,
+              "chronaxie": 32
+            },
+            {
+              "midi": 62,
+              "chronaxie": 32
+            },
+            {
+              "midi": 60,
+              "chronaxie": 32
+            },
+            {
+              "midi": 60,
+              "chronaxie": 32
+            },
+            {
+              "midi": 60,
+              "chronaxie": 64
+            }
+          ],
+          "totalChronaxie": 256
+        },
+        {
+          "sentence": [
+            {
+              "midi": 50,
+              "chronaxie": 32
+            },
+            {
+              "midi": 62,
+              "chronaxie": 32
+            },
+            {
+              "midi": 65,
+              "chronaxie": 32
+            },
+            {
+              "midi": 65,
+              "chronaxie": 32
+            },
+            {
+              "midi": 64,
+              "chronaxie": 32
+            },
+            {
+              "midi": 60,
+              "chronaxie": 32
+            },
+            {
+              "midi": 67,
+              "chronaxie": 64
+            }
+          ],
+          "totalChronaxie": 256
+        },
+        {
+          "sentence": [
+            {
+              "midi": 62,
+              "chronaxie": 32
+            },
+            {
+              "midi": 65,
+              "chronaxie": 32
+            },
+            {
+              "midi": 64,
+              "chronaxie": 32
+            },
+            {
+              "midi": 62,
+              "chronaxie": 32
+            },
+            {
+              "midi": 67,
+              "chronaxie": 32
+            },
+            {
+              "midi": 67,
+              "chronaxie": 32
+            },
+            {
+              "midi": 67,
+              "chronaxie": 64
+            }
+          ],
+          "totalChronaxie": 256
+        },
+        {
+          "sentence": [
+            {
+              "midi": 67,
+              "chronaxie": 32
+            },
+            {
+              "midi": 64,
+              "chronaxie": 32
+            },
+            {
+              "midi": 67,
+              "chronaxie": 32
+            },
+            {
+              "midi": 64,
+              "chronaxie": 32
+            },
+            {
+              "midi": 67,
+              "chronaxie": 32
+            },
+            {
+              "midi": 64,
+              "chronaxie": 32
+            },
+            {
+              "midi": 60,
+              "chronaxie": 64
+            }
+          ],
+          "totalChronaxie": 256
+        },
+        {
+          "sentence": [
+            {
+              "midi": 62,
+              "chronaxie": 32
+            },
+            {
+              "midi": 65,
+              "chronaxie": 32
+            },
+            {
+              "midi": 64,
+              "chronaxie": 32
+            },
+            {
+              "midi": 62,
+              "chronaxie": 32
+            },
+            {
+              "midi": 48,
+              "chronaxie": 32
+            },
+            {
+              "midi": 48,
+              "chronaxie": 32
+            },
+            {
+              "midi": 48,
+              "chronaxie": 64
+            }
+          ],
+          "totalChronaxie": 256
+        }
+      ]
+    },
+    {
+      "params": {
+        "style": "classical",
+        "mood": "calm",
+        "key": "C"
+      },
+      "minMidi": 60,
+      "maxMidi": 71,
+      "melody": [
+        {
+          "sentence": [
+            { "midi": 60, "chronaxie": 32 },
             { "midi": 62, "chronaxie": 32 },
             { "midi": 64, "chronaxie": 32 },
-            { "midi": 66, "chronaxie": 32 },
+            { "midi": 65, "chronaxie": 32 },
+            { "midi": 67, "chronaxie": 32 },
+            { "midi": 69, "chronaxie": 32 },
+            { "midi": 71, "chronaxie": 64 }
+          ],
+          "totalChronaxie": 256
+        },
+        {
+          "sentence": [
+            { "midi": 60, "chronaxie": 32 },
+            { "midi": 62, "chronaxie": 32 },
             { "midi": 64, "chronaxie": 32 },
-            { "midi": 62, "chronaxie": 128 }
-          ],
-          "totalChronaxie": 256
-        },
-        {
-          "sentence": [
-            { "midi": 69, "chronaxie": 32 },
+            { "midi": 62, "chronaxie": 32 },
+            { "midi": 60, "chronaxie": 32 },
             { "midi": 71, "chronaxie": 32 },
-            { "midi": 69, "chronaxie": 32 },
-            { "midi": 66, "chronaxie": 32 },
-            { "midi": 62, "chronaxie": 128 }
+            { "midi": 60, "chronaxie": 64 }
           ],
           "totalChronaxie": 256
         },
         {
           "sentence": [
-            { "midi": 66, "chronaxie": 32 },
-            { "midi": 69, "chronaxie": 32 },
-            { "midi": 71, "chronaxie": 32 },
-            { "midi": 69, "chronaxie": 32 },
-            { "midi": 66, "chronaxie": 128 }
-          ],
-          "totalChronaxie": 256
-        },
-        {
-          "sentence": [
+            { "midi": 60, "chronaxie": 32 },
+            { "midi": 62, "chronaxie": 32 },
+            { "midi": 64, "chronaxie": 32 },
+            { "midi": 67, "chronaxie": 32 },
             { "midi": 69, "chronaxie": 32 },
             { "midi": 67, "chronaxie": 32 },
-            { "midi": 66, "chronaxie": 32 },
+            { "midi": 64, "chronaxie": 64 }
+          ],
+          "totalChronaxie": 256
+        },
+        {
+          "sentence": [
+            { "midi": 62, "chronaxie": 32 },
             { "midi": 64, "chronaxie": 32 },
-            { "midi": 62, "chronaxie": 128 }
+            { "midi": 65, "chronaxie": 32 },
+            { "midi": 67, "chronaxie": 32 },
+            { "midi": 65, "chronaxie": 32 },
+            { "midi": 64, "chronaxie": 32 },
+            { "midi": 60, "chronaxie": 64 }
           ],
           "totalChronaxie": 256
         }

@@ -1,5 +1,5 @@
 ﻿import { DEFAULT_NOTE_LENGTH } from './constants';
-import { RawNote, SanitizedNote } from '../type';
+import { Melody, RawNote, SanitizedNote } from '../type';
 
 export const DEFAULT_CHRONAXIE = 128;
 export const MAX_CHRONAXIE = 512;
@@ -92,6 +92,15 @@ export function sanitizeNote(
   const effectiveRules = rules ?? resolveChronaxieRules(undefined, undefined);
   const chronaxie = normalizeChronaxie(note.chronaxie, effectiveRules);
   return { midi, chronaxie };
+}
+
+/** 逐音比对 midi、chronaxie 是否完全一致 */
+export function isMelodyEqual(a: Melody, b: Melody): boolean {
+  if (a.length !== b.length) return false;
+  return a.every((note, index) => {
+    const other = b[index];
+    return note.midi === other.midi && note.chronaxie === other.chronaxie;
+  });
 }
 
 /**

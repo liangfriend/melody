@@ -1,7 +1,8 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.median = median;
-exports.filterByMedianWeight = filterByMedianWeight;
+exports.mean = mean;
+exports.filterByMeanWeight = filterByMeanWeight;
 exports.medianFilterUntil = medianFilterUntil;
 exports.isSampleWithinRequestMidiRange = isSampleWithinRequestMidiRange;
 exports.calcSampleParamsWeight = calcSampleParamsWeight;
@@ -18,22 +19,28 @@ function median(values) {
     }
     return sorted[mid];
 }
-/** 保留 weight >= 中位数的项 */
-function filterByMedianWeight(items) {
+/** 计算数组平均值，用于反复权重阈值过滤 */
+function mean(values) {
+    if (!values.length)
+        return 0;
+    return values.reduce((sum, value) => sum + value, 0) / values.length;
+}
+/** 保留 weight >= 平均值的项 */
+function filterByMeanWeight(items) {
     if (!items.length)
         return [];
-    const threshold = median(items.map(item => item.weight));
+    const threshold = mean(items.map(item => item.weight));
     return items.filter(item => item.weight >= threshold);
 }
 /**
- * 反复按中位数过滤，直到数量 <= maxCount 或本轮无法继续减少。
- * 防止权重全相等时死循环。
+ * 反复按平均值过滤，直到数量 <= maxCount 或本轮无法继续减少。
+ * 使用平均值而非中位数，避免大量相同尾部权重时一轮过滤无效。
  */
 function medianFilterUntil(items, maxCount) {
     let current = [...items];
     while (current.length > maxCount) {
-        const next = filterByMedianWeight(current);
-        if (next.length === current.length)
+        const next = filterByMeanWeight(current);
+        if (next.length === current.length || next.length === 0)
             break;
         current = next;
     }

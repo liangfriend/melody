@@ -32,7 +32,7 @@ exports.WEIGHT_CONFIG = {
     /** 第 4 步：目标样本句选取 */
     targetSampleSentence: {
         /** 中位数反复过滤直到候选数 <= maxCandidates */
-        maxCandidates: 10,
+        maxCandidates: 4,
         /** 下一句 totalChronaxie 与参数相等 */
         chronaxieExact: 10,
         /** 相差 16 */

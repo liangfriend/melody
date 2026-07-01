@@ -7,6 +7,7 @@ exports.isRestMidi = isRestMidi;
 exports.clampMidi = clampMidi;
 exports.normalizeChronaxie = normalizeChronaxie;
 exports.sanitizeNote = sanitizeNote;
+exports.isMelodyEqual = isMelodyEqual;
 exports.resolveTargetNoteLength = resolveTargetNoteLength;
 exports.parsePositiveInt = parsePositiveInt;
 exports.parseOptionalMidiBound = parseOptionalMidiBound;
@@ -90,6 +91,15 @@ function sanitizeNote(note = {}, rules) {
     const effectiveRules = rules !== null && rules !== void 0 ? rules : resolveChronaxieRules(undefined, undefined);
     const chronaxie = normalizeChronaxie(note.chronaxie, effectiveRules);
     return { midi, chronaxie };
+}
+/** 逐音比对 midi、chronaxie 是否完全一致 */
+function isMelodyEqual(a, b) {
+    if (a.length !== b.length)
+        return false;
+    return a.every((note, index) => {
+        const other = b[index];
+        return note.midi === other.midi && note.chronaxie === other.chronaxie;
+    });
 }
 /**
  * 解析目标音符长度。

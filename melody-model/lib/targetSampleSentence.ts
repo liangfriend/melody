@@ -2,6 +2,7 @@
  * 第 4 步：按句遍历样本句数组表，对照上下文权重，选取目标样本句（下一句）。
  */
 import { GenerationState, SampleSentence } from '../type';
+import { isMelodyEqual } from './note';
 import { medianFilterUntil } from './sampleFilter';
 import { calcStep4PairWeight, weightedRandomPick } from './weight';
 import { WEIGHT_CONFIG } from './weightConfig';
@@ -18,6 +19,13 @@ function collectSampleSentenceCandidates(state: GenerationState): SampleSentence
 
   state.sampleSentencePairs.forEach(pair => {
     if (minTotalChronaxie !== null && pair.next.totalChronaxie < minTotalChronaxie) {
+      return;
+    }
+
+    if (
+      state.preSentence?.melody.length &&
+      isMelodyEqual(pair.next.sentence, state.preSentence.melody)
+    ) {
       return;
     }
 
@@ -45,6 +53,7 @@ export function pickTargetSampleSentenceStep4(state: GenerationState): void {
 
   const maxCount = WEIGHT_CONFIG.targetSampleSentence.maxCandidates;
   const filtered = medianFilterUntil(candidates, maxCount);
+  console.log('chicken',filtered.length,maxCount)
   const picked = weightedRandomPick(filtered);
   logger.debug(JSON.stringify(filtered,null, 2))
   logger.debug(JSON.stringify(picked,null, 2))

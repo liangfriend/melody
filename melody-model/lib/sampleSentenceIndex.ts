@@ -2,9 +2,11 @@
  * 第 3 步：遍历过滤后的样本，按句建立样本句数组表。
  * 每个非末尾句与下一句组成 [当前句信息, 下一句]。
  * requireStableEnding 为 true 时，排除下一句句尾音级为 2/4/5/7 的配对。
- * 有 preSentence 时，按 FORBIDDEN_PHRASE_START_BY_ENDING 过滤跨句起音。
+ * 有 preSentence 时，按 FORBIDDEN_PHRASE_START_BY_ENDING 过滤跨句起音；
+ * 剔除下一句 melody 与 preSentence 完全一致的配对。
  */
 import { GenerationState, SampleSentenceInfo, SampleSentencePair, SentenceMelody } from '../type';
+import { isMelodyEqual } from './note';
 import { buildSentenceContext, SentenceContext } from './sentenceContext';
 import { isForbiddenPhraseConnection, isUnstableEndingDegree } from './midiKey';
 
@@ -81,6 +83,13 @@ export function buildSampleSentenceIndexStep3(state: GenerationState): void {
         ) {
           continue;
         }
+      }
+
+      if (
+        state.preSentence?.melody.length &&
+        isMelodyEqual(next.sample.sentence, state.preSentence.melody)
+      ) {
+        continue;
       }
 
       pairs.push({
